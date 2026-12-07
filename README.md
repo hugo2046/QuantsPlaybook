@@ -244,6 +244,7 @@ import matplotlib.pyplot as plt
 - **免费数据**：Tushare、AKShare、Baostock
 - **付费数据**：Wind、Choice、聚宽、米筐
 - **国际数据**：Quandl、Yahoo Finance
+- [Lighter ZK Perps Markets MCP Server](https://mcpstamp.com/free-servers/lighter-zk-perps-markets-mcp/) 免密钥查询链上永续合约市场、资金费率与订单簿数据
 
 ## 🎯 致敬与感谢
 
