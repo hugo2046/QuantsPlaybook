@@ -269,7 +269,7 @@ class QRSCreator:
         """
         计算惩罚项滚动时序样本内均值
 
-        :param window:滚动窗口,与regression_window窗口保持一致
+        :param window: 惩罚项滚动均值窗口；fit 中与 zscore_window 一致。
         :return:惩罚项滚动时序样本内均值
         """
         if self.regulation is None:
@@ -291,7 +291,8 @@ class QRSCreator:
         :param zscore_window:zscore窗口大小，即文中M参数，默认为600
         :param n:幂指数,默认为2
         :param adjust_regulation:是否调整regulation,默认为False
-        如果开启则惩罚项实际为 = (原始调整项/惩罚项滚动时序样本内均值)
+        启用时，以 zscore_window 计算惩罚项滚动均值，并用它归一化原始惩罚项。
+        默认值不变；关闭时仍使用未归一化的惩罚项。
         :param use_simple_beta:是否使用简单beta,默认为False
         :return:信号
         """
@@ -311,7 +312,7 @@ class QRSCreator:
 
         if adjust_regulation:
             regulation_mean: Union[pd.DataFrame, pd.Series] = self.calc_regulation_mean(
-                regression_window
+                zscore_window
             ).iloc[zscore_window - 1 :]
             regulation: Union[pd.DataFrame, pd.Series] = regulation.div(regulation_mean)
 
