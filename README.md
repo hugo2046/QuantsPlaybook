@@ -272,5 +272,8 @@ import matplotlib.pyplot as plt
 
 ![image](https://raw.githubusercontent.com/hugo2046/Quantitative-analysis/master/coffee.png)
 
+## 许可证
 
+本仓库中由 hugo2046 享有版权或有权按此协议授权的原创源代码和文档，适用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)，SPDX 标识为 `LicenseRef-MITNC-1.0`。
 
+此许可不适用于券商研报、第三方论文、数据、图片、引入的第三方代码，以及未确认有权授权的外部贡献。这些材料不因收录在本仓库内而获得新授权。已有许可和版权声明继续有效；例如带有 Microsoft 版权声明的 `dump_bin.py` 仍按其原 MIT 许可处理。
