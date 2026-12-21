@@ -11,8 +11,6 @@ d-LE-SC算法实现用于领先-滞后聚类
 基于: "A tug of war across the market: overnight-vs-daytime lead-lag networks
 and clustering-based portfolio strategies" (第4.2节)
 
-作者: Generated with Claude Code
-
 Status: CORE - GPU加速核心算法
 Usage: 核心算法实现，被FactorPipeline和其他模块调用
 Features:
